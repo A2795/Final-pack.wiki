@@ -21,16 +21,16 @@ In week 5 and 6, I learned how to created persistence USB OS, and I learned on t
 
 I wrote an essay about An Industry Guide to Becoming a Software Engin 500 words response and I learned how to check on my runlevel.: [Week7](https://github.com/A2795/Week7)
 
-I combine all my week-1 to week-7 into one repository. I also give issue. [Week8](https://github.com/A2795/Week8-midterm)
+I just apply all the script from week2 to week7 into one. I also give issue. [Week8](https://github.com/A2795/Week8-midterm)
 
 I combined my week 9 and 10.learned new command regard routing and figure out the network interfaces [Week9](https://github.com/A2795/Week9) and [Week10](https://github.com/A2795/Week10)
 
 
+in week 11, for  really late midterm. and I also my script chapter 11 [Week11](https://github.com/A2795/Week12)
 
 
 
 
-[Week11](https://github.com/A2795/Week12)
 
 [Week12 and 13](https://github.com/A2795/Week13)
 

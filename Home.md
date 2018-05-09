@@ -65,6 +65,4 @@ Before you begin with this guide, you should have a separate, non-root user acco
 Step 1: Install Apache
 The Apache web server is currently the most popular web server in the world, which makes it a great default choice for hosting a website.
 
-We can install Apache easily using Ubuntu's package manager, apt. A package manage
-
-[Our Final Project/ Linux Star](https://github.com/kml74123/Web-Server-Team)
+We can install Apache easily using Ubuntu's package manager, apt. A package manage [Our Final Project/ Linux Star](https://github.com/kml74123/Web-Server-Team)

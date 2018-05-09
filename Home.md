@@ -29,10 +29,10 @@ I combined my week 9 and 10.learned new command regard routing and figure out th
 in week 11, for  really late midterm. and I also my script chapter 11 [Week11](https://github.com/A2795/Week12)
 
 
+In week 12 and 13 we started to work on group project Web Server, and also I wrote chapter 12 and 13 scripts [Week12 and 13](https://github.com/A2795/Week13)
 
 
 
-[Week12 and 13](https://github.com/A2795/Week13)
 
 [Week14](https://github.com/A2795/Week14rev)
 

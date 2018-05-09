@@ -1,4 +1,8 @@
-Welcome to the Final-pack wiki!
+******Welcome to the Final-pack!******
+
+                                              Introduction
+
+This is the file for my Final-Pack here you will find a description of what I learned this semester for my Networking 3 Linux class as well as the link to that repository here in Github where they are hosted and my each week I completed a shell script. The book that we read for this class was Brian Ward's "How Linux Works". The assignments will be inside each repository. Click in each weeks repository to see the contents of that particular week.
 
 [Week2](https://github.com/A2795/Week2)
 
@@ -25,5 +29,6 @@ Welcome to the Final-pack wiki!
 [Week14](https://github.com/A2795/Week14rev)
 
 [Week15](https://github.com/A2795/week15)
+
 
 

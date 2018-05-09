@@ -39,7 +39,7 @@ In week 15, I wrote this script [Week15](https://github.com/A2795/week15)
 
 
 
-                  I contributed to our project, Team Name: Linux Star 
+                  I contributed to our project, Linux Star 
 
 
 Hosting a web server we using apache2 to make a server host. 

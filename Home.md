@@ -16,10 +16,12 @@ In week 3, I learned about the /dev/null directory. Everything that gets sent to
 
 In week 4, I learned how I could install git unto my Linux distro, clone a repository from github, git status, git add, git commit, git pull or push my contribution unto Github. This week gives knowledge how I pushed my scripts. [Week4](https://github.com/A2795/Chapter-4)
 
+In week 5 and 6, I learned how to created persistence USB OS, and I learned on the grub environment and its importance to the OS, as well as were to obtain necessary log files in order to diagnose system errors using kern.log. [Week5](https://github.com/A2795/Week5) and [Week6](https://github.com/A2795/Week6)
 
-[Week5](https://github.com/A2795/Week5)
 
-[Week6](https://github.com/A2795/Week6)
+
+
+
 
 [Week7](https://github.com/A2795/Week7)
 

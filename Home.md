@@ -21,10 +21,10 @@ In week 5 and 6, I learned how to created persistence USB OS, and I learned on t
 
 I wrote an essay about An Industry Guide to Becoming a Software Engin 500 words response and I learned how to check on my runlevel.: [Week7](https://github.com/A2795/Week7)
 
+I have combine all my week-1 to week-7 into one repository. I also give issue. [Week8](https://github.com/A2795/Week8-midterm)
 
 
 
-[Week8](https://github.com/A2795/Week8-midterm)
 
 [Week9](https://github.com/A2795/Week9)
 

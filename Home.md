@@ -14,9 +14,8 @@ In week 2, I learned the most essentially Linux commands and using the terminal 
  
 In week 3, I learned about the /dev/null directory. Everything that gets sent to this directory will be discarted by the kernel. I also learn about the dd utility and about it's different uses. I used this utility when I created my bootable USB. Find that documantation here: BootableUSB In this chapter I also learned about how the udevd daemon operates. [Week3](https://github.com/A2795/My-Script2.sh)
 
+In week 4, I learned to how I could install git unto my Linux distro, clone a repository from github, git status, git add, git commit, git pull or push my contribution unto Github. This week gives knowledge how I pushed my scripts. [Week4](https://github.com/A2795/Chapter-4)
 
-
-[Week4](https://github.com/A2795/Chapter-4)
 
 [Week5](https://github.com/A2795/Week5)
 

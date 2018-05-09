@@ -39,6 +39,32 @@ In week 15, I wrote this script [Week15](https://github.com/A2795/week15)
 
 
 
+                  I contributed to our project, Team Name: Linux Star 
 
+
+Hosting a web server we using apache2 to make a server host. 
+
+Web server is a program that uses HTTP(Hypertext transfer protocol) to serue the file from web pages, in response to the request which one forward by their computes HTTP clients.
+
+Web servers have plugins to support scripting languages like perl, PHP, ASP, JSP
+Example; Apache tomcat, microsoft’s internet information server, Nginx, google web server.
+
+-HTTP(Hypertext transfer protocol) is a well known protocol used in web servers. HTTP is responsible for answering and responding to incoming requests.
+
+-Php is a language that is used to develop static or dynamic websites.  PHP uses a mix of interpretation and compilation to provide the best combination of performance and flexibility for developers
+
+-Apache Software exists to provide robust and commercial-grade reference implementations of many types of software. It must remain a platform upon which individuals and institutions can be.
+
+How To Install Linux, Apache, MySQL, PHP (LAMP) stack on Ubuntu..
+A "LAMP" stack is a group of open source software that is typically installed together to enable a server to host dynamic websites and web apps. This term is actually an acronym which represents the Linux operating system, with the Apache web server. The site data is stored in a MySQL database, and dynamic content is processed by PHP.
+
+In this guide, we'll get a LAMP stack installed on an Ubuntu 14.04 Droplet. Ubuntu will fulfill our first requirement: a Linux operating system.
+Prerequisites
+Before you begin with this guide, you should have a separate, non-root user account set up on your server. You can learn how to do this by completing steps 1-4 in the initial server setup for Ubuntu 14.04.
+
+Step 1: Install Apache
+The Apache web server is currently the most popular web server in the world, which makes it a great default choice for hosting a website.
+
+We can install Apache easily using Ubuntu's package manager, apt. A package manage
 
 [Our Final Project/ Linux Star](https://github.com/kml74123/Web-Server-Team)

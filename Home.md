@@ -32,9 +32,7 @@ in week 11, for  really late midterm. and I also my script chapter 11 [Week11](h
 In week 12 and 13 we started to work on group project Web Server, and also I wrote chapter 12 and 13 scripts [Week12 and 13](https://github.com/A2795/Week13)
 
 
-
-
-[Week14](https://github.com/A2795/Week14rev)
+In week 14, I wrote 500 words about A Window Manager and Compiling in C. [Week14](https://github.com/A2795/Week14rev)
 
 [Week15](https://github.com/A2795/week15)
 

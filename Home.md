@@ -19,11 +19,10 @@ In week 4, I learned how I could install git unto my Linux distro, clone a repos
 In week 5 and 6, I learned how to created persistence USB OS, and I learned on the grub environment and its importance to the OS, as well as were to obtain necessary log files in order to diagnose system errors using kern.log. [Week5](https://github.com/A2795/Week5) and [Week6](https://github.com/A2795/Week6)
 
 
+An Industry Guide to Becoming a Software Engin 500 words response: [Week7](https://github.com/A2795/Week7)
 
 
 
-
-[Week7](https://github.com/A2795/Week7)
 
 [Week8](https://github.com/A2795/Week8-midterm)
 

@@ -9,7 +9,8 @@ This is the file for my Final-Pack here you will find a description of what I le
 
 
 
-In week 2, I learned the most essentially Linux commands I never know before and it help me to improve my knowledge to navigate around in Linux system. [Week2](https://github.com/A2795/Week2) 
+In week 2, I learned the most essentially Linux commands and using the terminal how to writing script. it help me to improve my knowledge to navigate around in Linux system, and to learned to copy files and directories, move files and directories, delete , compress and append information into files. [Week2](https://github.com/A2795/Week2) 
+
  
 In week 3, I learned about the /dev/null directory. Everything that gets sent to this directory will be discarted by the kernel. I also learn about the dd utility and about it's different uses. I used this utility when I created my bootable USB. Find that documantation here: BootableUSB In this chapter I also learned about how the udevd daemon operates. [Week3](https://github.com/A2795/My-Script2.sh)
 
